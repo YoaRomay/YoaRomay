@@ -1,85 +1,106 @@
-<p align="center"><img src="https://raw.githubusercontent.com/YoaRomay/YoaRomay/main/assets/profile-header.svg" width="100%" alt="Yoandry Romay — Engenharia de software · Desenvolvimento web · SEO e marketing digital" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/YoaRomay/YoaRomay/main/assets/profile-header.svg" width="100%" alt="Yoandry Romay — Desenvolvimento Web, WordPress e Drupal, MarTech e mensuração" /></p>
 
 <p align="center"><a href="https://github.com/YoaRomay/YoaRomay/blob/main/README.md"><strong>Português</strong></a> · <a href="https://github.com/YoaRomay/YoaRomay/blob/main/README.en.md">English</a> · <a href="https://github.com/YoaRomay/YoaRomay/blob/main/README.es.md">Español</a></p>
 
-<p align="center"><strong>Engenharia de software · Desenvolvimento web · SEO e marketing digital</strong></p>
+<p align="center"><strong>Desenvolvedor Web | WordPress e Drupal | SEO técnico, MarTech e Marketing Digital</strong></p>
 
-<p align="center"><a href="https://www.linkedin.com/in/yoandry-romay/">LinkedIn</a> · <a href="mailto:yoandry.romay@gmail.com">E-mail</a> · <a href="https://profiles.wordpress.org/yoaromay/">WordPress.org</a></p>
+<p align="center"><a href="https://yoandryromay.com/">Portfólio</a> · <a href="https://www.linkedin.com/in/yoandry-romay/">LinkedIn</a> · <a href="https://profiles.wordpress.org/yoaromay/">WordPress.org</a> · <a href="mailto:yoandry.romay@gmail.com">E-mail</a></p>
 
-Sou engenheiro em Ciências Informáticas pela Universidad de las Ciencias Informáticas (UCI), em Havana, com mais de 6 anos de experiência digital. Trabalho com desenvolvimento web, SEO técnico, performance, conteúdo e aquisição digital. Atualmente sou <strong>Analista de Marketing Digital na Nikko Turismo</strong>, em São Paulo.
+Sou engenheiro em Ciências Informáticas pela Universidad de las Ciencias Informáticas (UCI), em Havana, e tenho mais de 6 anos de experiência em desenvolvimento web e soluções digitais. Moro em São Paulo e trabalho como freelancer, desde 2026 sob a marca própria **PrimeKore**. Minha atuação conecta desenvolvimento, CMS e marketing digital: construo e evoluo sites, implemento integrações e acompanho os resultados com dados.
+
+## Competências técnicas
+
+- **Desenvolvimento web e CMS:** WordPress, Drupal, PHP, JavaScript, HTML5, CSS3, Bootstrap, Twig, Elementor, Advanced Custom Fields (ACF), CPT, taxonomias, AJAX e APIs REST.
+- **MarTech e Web Analytics:** Google Tag Manager (GTM), Google Analytics 4 (GA4), Google Search Console, configuração de tags, acionadores, eventos personalizados e conversões.
+- **SEO e performance web:** SEO técnico e on-page, indexação, arquitetura de conteúdo, Core Web Vitals, Lighthouse, PageSpeed Insights, cache e responsividade.
+- **Marketing digital:** Google Ads (Rede de Pesquisa), palavras-chave, segmentação geográfica, análise de CPC, CTR e conversões; apoio à produção de conteúdos e campanhas.
+- **Ferramentas e fluxo de trabalho:** Git/GitHub, MySQL, PostgreSQL, Linux, Composer, Drush, Lovable e ferramentas de IA como apoio ao desenvolvimento, design e conteúdo.
 
 ## Projetos em destaque
 
-As capturas abrem os sites. A apresentação em uma coluna mantém textos e imagens legíveis também em dispositivos móveis.
+Alguns trabalhos que mostram como aplico desenvolvimento web, integrações de marketing e mensuração em situações reais. Parte do código de projetos de clientes está em repositórios privados; os links abaixo apresentam os resultados disponíveis publicamente.
 
-<table>
-<tr><td width="100%">
-<a href="https://nikkoturismo.com.br/"><img src="https://raw.githubusercontent.com/YoaRomay/YoaRomay/main/assets/previews/nikko-turismo.jpg" alt="Nikko Turismo website screenshot" width="100%" /></a>
-<h3><a href="https://nikkoturismo.com.br/">Nikko Turismo</a></h3>
-<p>Desenvolvimento e evolução do site da agência, com tema filho WordPress, estrutura dinâmica para pacotes turísticos e páginas de campanhas.</p>
-<p><code>WordPress</code> <code>PHP</code> <code>ACF</code> <code>Elementor</code></p>
-<p><a href="https://nikkoturismo.com.br/"><strong>Abrir site →</strong></a></p>
-</td></tr>
-<tr><td width="100%">
-<a href="https://nikkoturismo.com.br/costao-matsuri/"><img src="https://raw.githubusercontent.com/YoaRomay/YoaRomay/main/assets/previews/costao-matsuri.jpg" alt="Costão Matsuri website screenshot" width="100%" /></a>
-<h3><a href="https://nikkoturismo.com.br/costao-matsuri/">Costão Matsuri</a></h3>
-<p>Landing page turística para apresentar a oferta, organizar informações da viagem e estimular pedidos de orçamento.</p>
-<p><code>Landing page</code> <code>WordPress</code> <code>UX</code> <code>Marketing</code></p>
-<p><a href="https://nikkoturismo.com.br/costao-matsuri/"><strong>Abrir site →</strong></a></p>
-</td></tr>
-<tr><td width="100%">
-<a href="https://ncvinilicos.com.br/"><img src="https://raw.githubusercontent.com/YoaRomay/YoaRomay/main/assets/previews/nc-vinilicos.jpg" alt="NC Vinílicos website screenshot" width="100%" /></a>
-<h3><a href="https://ncvinilicos.com.br/">NC Vinílicos</a></h3>
-<p>Presença digital para empresa de revestimentos vinílicos, com páginas comerciais responsivas e contato via WhatsApp.</p>
-<p><code>WordPress</code> <code>SEO local</code> <code>Google Ads</code> <code>WhatsApp</code></p>
-<p><a href="https://ncvinilicos.com.br/"><strong>Abrir site →</strong></a></p>
-</td></tr>
-<tr><td width="100%">
-<a href="https://primekore.com.br/"><img src="https://raw.githubusercontent.com/YoaRomay/YoaRomay/main/assets/previews/primekore.jpg" alt="PrimeKore website screenshot" width="100%" /></a>
-<h3><a href="https://primekore.com.br/">PrimeKore</a></h3>
-<p>Projeto de marca e presença digital para serviços web e marketing: identidade visual, páginas de serviços, conteúdo e SEO.</p>
-<p><code>WordPress</code> <code>Web design</code> <code>SEO</code> <code>Performance</code></p>
-<p><a href="https://primekore.com.br/"><strong>Abrir site →</strong></a></p>
-</td></tr>
-</table>
+### Nikko Turismo — Site institucional e catálogo de viagens
 
-## Experiência
+Desenvolvimento e evolução do site em WordPress, com tema filho, catálogo dinâmico de pacotes turísticos, CPT, taxonomias, ACF e filtros AJAX. SEO técnico, performance e integração com GA4/GTM.
 
-- **Out. 2026–atual · Nikko Turismo, São Paulo** — Analista de Marketing Digital; desenvolvimento do site, SEO, conteúdo e páginas de campanhas.
-- **Mai. 2025–atual · Projetos independentes** — Conteúdo para TikTok, YouTube, Facebook e Instagram; roteiros, storytelling, branding e crescimento orgânico.
-- **Fev.–mai. 2026 · PrimeKore — Soluções Digitais** — Sites, landing pages e lojas virtuais, SEO e gestão de projetos para negócios locais.
-- **Jul. 2018–fev. 2022 · XETID, Havana** — Portais institucionais em Drupal, SEO técnico, performance, acessibilidade, responsividade e integrações.
-- **Nov. 2017–jul. 2018 · XETID, Havana** — Suporte e desenvolvimento web; manutenção Drupal, correção de falhas e melhorias funcionais.
+`WordPress` · `PHP` · `ACF` · `Elementor` · `AJAX`
 
-<details><summary><strong>Projetos institucionais e trabalho técnico</strong></summary>
+<a href="https://nikkoturismo.com.br/"><img src="https://raw.githubusercontent.com/YoaRomay/YoaRomay/main/assets/previews/nikko-turismo.jpg" alt="Captura do site — Nikko Turismo" width="500" /></a>
 
-- [Portal do Ministério das Comunicações de Cuba (MINCOM)](https://www.mincom.gob.cu)
-- [Sistema de Trâmites Online do MINCOM](https://www.mincom.gob.cu/tramites)
-- [Portal oficial da XETID](https://www.xetid.cu)
-- Portal institucional da ACRC — melhorias front-end, responsividade e conteúdo.
-- Participação na certificação de qualidade do portal do MINCOM pelo Centro Nacional de Qualidade de Software (2019).
+[Ver site](https://nikkoturismo.com.br/)
 
-</details>
+### ZEEB Arquitetura — MarTech, rastreamento de conversões e Google Ads
 
-## Competências
+Integrações implementadas em uma landing page existente, desenvolvida com Lovable: GTM, GA4, Search Console e Google Ads. Tags, acionadores e eventos de scroll, permanência e cliques no WhatsApp para acompanhar a jornada até o contato. Planejamento e gestão da campanha de pesquisa; o cliente passou a receber leads na primeira semana.
 
-**Desenvolvimento:** PHP · JavaScript · HTML5 · CSS3 · WordPress · Drupal 7–10 · Elementor · ACF · Bootstrap · Twig · APIs REST · MySQL · PostgreSQL · Git · Linux · Composer · Drush
+`Lovable` · `Google Tag Manager` · `GA4` · `Google Ads` · `Search Console`
 
-**SEO e marketing:** SEO técnico/on-page · palavras-chave · Google Search Console · GA4 · Google Tag Manager · Google Ads · Google Business Profile · performance e métricas
+[Ver projetos no portfólio](https://yoandryromay.com/projetos/)
 
-**Criação:** Photoshop · Adobe Illustrator · ChatGPT · Gemini · Copilot · ferramentas de IA e automação
+### NC Vinílicos — Landing page e captação de leads
 
-## Formação e idiomas
+Criação da landing page responsiva, integração com WhatsApp, SEO e gestão de campanhas de pesquisa no Google Ads. Configuração de eventos e conversões com GA4/GTM. O cliente relatou a chegada de leads já na primeira semana.
 
-**Engenharia em Ciências Informáticas** · UCI, Havana · **2010–2015**  
-**EF SET English Certificate** · **61/100** · [Ver certificado](https://www.efset.org/cert/1CibFk)
+`WordPress` · `Google Ads` · `GA4` · `GTM`
 
-**Idiomas conforme o CV:** espanhol nativo (C2) · português intermediário (B1) · inglês intermediário (B1) · russo iniciante (A1).
+<a href="https://ncvinilicos.com.br/"><img src="https://raw.githubusercontent.com/YoaRomay/YoaRomay/main/assets/previews/nc-vinilicos.jpg" alt="Captura do site — NC Vinílicos" width="500" /></a>
+
+[Ver site](https://ncvinilicos.com.br/)
+
+### Costão Matsuri 2027 — Landing page e campanha digital
+
+Desenvolvimento de página promocional para a Nikko Turismo, com galeria, formulário de interesse e conteúdo responsivo. Apoio à campanha digital, incluindo Google Ads, Meta Business Suite e acompanhamento de indicadores.
+
+`WordPress` · `Elementor` · `Landing page` · `GA4`
+
+<a href="https://nikkoturismo.com.br/costao-matsuri/"><img src="https://raw.githubusercontent.com/YoaRomay/YoaRomay/main/assets/previews/costao-matsuri.jpg" alt="Captura do site — Costão Matsuri 2027" width="500" /></a>
+
+[Ver site](https://nikkoturismo.com.br/costao-matsuri/)
+
+### Yoandry Romay — Portfólio profissional
+
+Site autoral em WordPress, com Elementor, ACF, conteúdo dinâmico, filtros e organização de projetos, além de SEO técnico e performance.
+
+`WordPress` · `Elementor` · `ACF` · `AJAX` · `SEO`
+
+[Ver site](https://yoandryromay.com/)
+
+### PrimeKore — Site e presença digital de marca própria
+
+Desenvolvimento do site WordPress, identidade visual, páginas de serviços, conteúdo e canais de contato da minha atuação independente.
+
+`WordPress` · `SEO` · `Web design` · `Performance`
+
+<a href="https://primekore.com.br/"><img src="https://raw.githubusercontent.com/YoaRomay/YoaRomay/main/assets/previews/primekore.jpg" alt="Captura do site — PrimeKore" width="500" /></a>
+
+[Ver site](https://primekore.com.br/)
+
+## Experiência profissional
+
+- **Jan. 2024–atual · Atuação independente / PrimeKore, Brasil e Cuba** — Desenvolvedor Web e Analista de Marketing Digital (Freelancer). Desde 2026 sob a marca PrimeKore: sites e landing pages, personalizações WordPress, SEO técnico, Google Ads, GA4/GTM e gestão de projetos do planejamento à entrega.
+- **Set.–nov. 2026 · Nikko Turismo, São Paulo** — Analista de Marketing Digital | Desenvolvimento Web. WordPress, ACF, CPT, filtros AJAX, campanha Costão Matsuri 2027, SEO, performance e mensuração digital.
+- **Jul. 2018–fev. 2022 · XETID, Havana** — Especialista em Desenvolvimento Web. Desenvolvimento, evolução e manutenção de portais institucionais em Drupal, PHP, Twig, JavaScript e Bootstrap, integrações REST, usabilidade, acessibilidade e desempenho em equipes multidisciplinares.
+- **Nov. 2017–jul. 2018 · XETID, Havana** — Especialista em Suporte e Desenvolvimento Web. Diagnóstico e correção de falhas, manutenção de portais Drupal e implementação de melhorias de interface e funcionalidades.
+
+## Projetos institucionais em Drupal
+
+- **Portal institucional da XETID** — desenvolvimento e manutenção em equipe; interfaces responsivas, organização de conteúdo e melhorias de desempenho.
+- **Portal institucional do MINCOM** — desenvolvimento e evolução do portal oficial do Ministério das Comunicações de Cuba; participação no processo de auditoria e certificação de qualidade de software em 2019 pelo Centro Nacional de Qualidade de Software.
+- **Sistema de Trâmites Online do MINCOM** — manutenção e evolução de funcionalidades, navegação e usabilidade da plataforma de serviços digitais.
+- **Portal institucional da ACRC** — participação no desenvolvimento e manutenção em Drupal, com ajustes front-end, responsividade e organização de conteúdo.
 
 ## Outros projetos
 
-**Contextual Media SEO** — plugin independente para WordPress que revisa metadados e usos contextuais de imagens, com interface em português, inglês e espanhol.
+- **Contextual Media SEO** — plugin independente para WordPress que revisa metadados e usos contextuais de imagens, com interface em português, inglês e espanhol.
+- **[El Narrador del Velo](https://www.tiktok.com/@elnarradordelvelo)** — projeto autoral de conteúdo audiovisual e storytelling em espanhol. Planejamento editorial, roteiros, produção com IA generativa, edição e acompanhamento de métricas.
 
-[El Narrador del Velo](https://www.tiktok.com/@elnarradordelvelo) — projeto próprio de conteúdo e storytelling.
+## Formação e idiomas
 
-<p align="center"><a href="https://github.com/YoaRomay/YoaRomay/blob/main/README.md"><strong>PT</strong></a> · <a href="https://github.com/YoaRomay/YoaRomay/blob/main/README.en.md">EN</a> · <a href="https://github.com/YoaRomay/YoaRomay/blob/main/README.es.md">ES</a></p>
+**Engenharia em Ciências Informáticas · Universidad de las Ciencias Informáticas (UCI), Havana · 2010–2015.**
+
+Espanhol nativo · Português avançado · Inglês intermediário (boa compreensão de leitura).
+
+EF SET English Certificate — 61/100 (2022, avaliação histórica; não representa necessariamente meu nível atual). [Ver certificado](https://www.efset.org/cert/1CibFk).
+
+<p align="center"><a href="https://yoandryromay.com/">Portfólio</a> · <a href="https://www.linkedin.com/in/yoandry-romay/">LinkedIn</a> · <a href="https://profiles.wordpress.org/yoaromay/">WordPress.org</a> · <a href="mailto:yoandry.romay@gmail.com">E-mail</a></p>
