@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/YoaRomay/YoaRomay/main/assets/profile-header.svg" width="100%" alt="Yoandry Romay — Web development, WordPress and Drupal, MarTech and analytics" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/YoaRomay/YoaRomay/0d4dcbffc638bb273e73b39d6eb5d7a3035ded23/assets/profile-header.svg" width="100%" alt="Yoandry Romay — Web development, WordPress and Drupal, MarTech and analytics" /></p>
 
 <p align="center"><a href="https://github.com/YoaRomay/YoaRomay/blob/main/README.md">Português</a> · <a href="https://github.com/YoaRomay/YoaRomay/blob/main/README.en.md"><strong>English</strong></a> · <a href="https://github.com/YoaRomay/YoaRomay/blob/main/README.es.md">Español</a></p>
 
