@@ -1,85 +1,106 @@
-<p align="center"><img src="https://raw.githubusercontent.com/YoaRomay/YoaRomay/main/assets/profile-header.svg" width="100%" alt="Yoandry Romay — Software engineering · Web development · SEO and digital marketing" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/YoaRomay/YoaRomay/main/assets/profile-header.svg" width="100%" alt="Yoandry Romay — Web development, WordPress and Drupal, MarTech and analytics" /></p>
 
 <p align="center"><a href="https://github.com/YoaRomay/YoaRomay/blob/main/README.md">Português</a> · <a href="https://github.com/YoaRomay/YoaRomay/blob/main/README.en.md"><strong>English</strong></a> · <a href="https://github.com/YoaRomay/YoaRomay/blob/main/README.es.md">Español</a></p>
 
-<p align="center"><strong>Software engineering · Web development · SEO and digital marketing</strong></p>
+<p align="center"><strong>Web Developer | WordPress and Drupal | Technical SEO, MarTech and Digital Marketing</strong></p>
 
-<p align="center"><a href="https://www.linkedin.com/in/yoandry-romay/">LinkedIn</a> · <a href="mailto:yoandry.romay@gmail.com">Email</a> · <a href="https://profiles.wordpress.org/yoaromay/">WordPress.org</a></p>
+<p align="center"><a href="https://yoandryromay.com/">Portfolio</a> · <a href="https://www.linkedin.com/in/yoandry-romay/">LinkedIn</a> · <a href="https://profiles.wordpress.org/yoaromay/">WordPress.org</a> · <a href="mailto:yoandry.romay@gmail.com">Email</a></p>
 
-I hold a Computer Science Engineering degree from Universidad de las Ciencias Informáticas (UCI), Havana, and have over six years of digital experience. My work spans web development, technical SEO, performance, content and digital acquisition. I currently work as a <strong>Digital Marketing Analyst at Nikko Turismo</strong> in São Paulo.
+I hold a Computer Science Engineering degree from Universidad de las Ciencias Informáticas (UCI) in Havana and have more than six years of experience in web development and digital solutions. Based in São Paulo, I work independently as a freelancer, using my own brand **PrimeKore** since 2026. I connect web development, CMS platforms and digital marketing: building and improving websites, implementing integrations and using data to evaluate results.
+
+## Technical skills
+
+- **Web development and CMS:** WordPress, Drupal, PHP, JavaScript, HTML5, CSS3, Bootstrap, Twig, Elementor, Advanced Custom Fields (ACF), custom post types, taxonomies, AJAX and REST APIs.
+- **MarTech and web analytics:** Google Tag Manager (GTM), Google Analytics 4 (GA4), Google Search Console, tag and trigger setup, custom events and conversion tracking.
+- **Technical SEO and web performance:** Technical and on-page SEO, indexing, content architecture, Core Web Vitals, Lighthouse, PageSpeed Insights, caching and responsive design.
+- **Digital marketing:** Google Ads Search campaigns, keyword research, geographic targeting, CPC, CTR and conversion analysis; support for content production and campaigns.
+- **Tools and workflow:** Git/GitHub, MySQL, PostgreSQL, Linux, Composer, Drush, Lovable and AI tools to support development, design and content.
 
 ## Featured projects
 
-Screenshots link to the live websites. The single-column layout keeps the content readable on mobile.
+Selected work showing how I apply web development, marketing integrations and measurement in real projects. Some client code is stored in private repositories; the links below show publicly available work.
 
-<table>
-<tr><td width="100%">
-<a href="https://nikkoturismo.com.br/"><img src="https://raw.githubusercontent.com/YoaRomay/YoaRomay/main/assets/previews/nikko-turismo.jpg" alt="Nikko Turismo website screenshot" width="100%" /></a>
-<h3><a href="https://nikkoturismo.com.br/">Nikko Turismo</a></h3>
-<p>Website development for the travel agency, with a custom WordPress child theme, dynamic package structure and campaign pages.</p>
-<p><code>WordPress</code> <code>PHP</code> <code>ACF</code> <code>Elementor</code></p>
-<p><a href="https://nikkoturismo.com.br/"><strong>Visit website →</strong></a></p>
-</td></tr>
-<tr><td width="100%">
-<a href="https://nikkoturismo.com.br/costao-matsuri/"><img src="https://raw.githubusercontent.com/YoaRomay/YoaRomay/main/assets/previews/costao-matsuri.jpg" alt="Costão Matsuri website screenshot" width="100%" /></a>
-<h3><a href="https://nikkoturismo.com.br/costao-matsuri/">Costão Matsuri</a></h3>
-<p>Tourism landing page to present the offer, organize trip information and encourage quote requests.</p>
-<p><code>Landing page</code> <code>WordPress</code> <code>UX</code> <code>Marketing</code></p>
-<p><a href="https://nikkoturismo.com.br/costao-matsuri/"><strong>Visit website →</strong></a></p>
-</td></tr>
-<tr><td width="100%">
-<a href="https://ncvinilicos.com.br/"><img src="https://raw.githubusercontent.com/YoaRomay/YoaRomay/main/assets/previews/nc-vinilicos.jpg" alt="NC Vinílicos website screenshot" width="100%" /></a>
-<h3><a href="https://ncvinilicos.com.br/">NC Vinílicos</a></h3>
-<p>Digital presence for a vinyl flooring company, with responsive service pages and WhatsApp contact.</p>
-<p><code>WordPress</code> <code>SEO local</code> <code>Google Ads</code> <code>WhatsApp</code></p>
-<p><a href="https://ncvinilicos.com.br/"><strong>Visit website →</strong></a></p>
-</td></tr>
-<tr><td width="100%">
-<a href="https://primekore.com.br/"><img src="https://raw.githubusercontent.com/YoaRomay/YoaRomay/main/assets/previews/primekore.jpg" alt="PrimeKore website screenshot" width="100%" /></a>
-<h3><a href="https://primekore.com.br/">PrimeKore</a></h3>
-<p>Brand and digital presence for web and marketing services: visual identity, service pages, content and SEO.</p>
-<p><code>WordPress</code> <code>Web design</code> <code>SEO</code> <code>Performance</code></p>
-<p><a href="https://primekore.com.br/"><strong>Visit website →</strong></a></p>
-</td></tr>
-</table>
+### Nikko Turismo — Website and travel package catalog
 
-## Experience
+Development and ongoing improvements to a WordPress website with a child theme, dynamic package catalog, custom post types, taxonomies, ACF and AJAX filters. Technical SEO, web performance and GA4/GTM integration.
 
-- **Oct. 2026–present · Nikko Turismo, São Paulo** — Digital Marketing Analyst; website development, SEO, content and campaign pages.
-- **May 2025–present · Independent projects** — Content for TikTok, YouTube, Facebook and Instagram; scripts, storytelling, branding and organic growth.
-- **Feb.–May 2026 · PrimeKore — Soluções Digitais** — Websites, landing pages and online stores, SEO and project delivery for local businesses.
-- **Jul. 2018–Feb. 2022 · XETID, Havana** — Drupal institutional portals, technical SEO, performance, accessibility, responsive interfaces and integrations.
-- **Nov. 2017–Jul. 2018 · XETID, Havana** — Web support and development; Drupal maintenance, bug fixes and functional improvements.
+`WordPress` · `PHP` · `ACF` · `Elementor` · `AJAX`
 
-<details><summary><strong>Institutional projects and technical work</strong></summary>
+<a href="https://nikkoturismo.com.br/"><img src="https://raw.githubusercontent.com/YoaRomay/YoaRomay/main/assets/previews/nikko-turismo.jpg" alt="Website screenshot — Nikko Turismo" width="500" /></a>
 
-- [Cuba's Ministry of Communications portal (MINCOM)](https://www.mincom.gob.cu)
-- [MINCOM Online Procedures System](https://www.mincom.gob.cu/tramites)
-- [XETID official website](https://www.xetid.cu)
-- ACRC institutional portal — front-end, responsive design and content improvements.
-- Contributed to the MINCOM portal's quality certification with the National Software Quality Center (2019).
+[Visit website](https://nikkoturismo.com.br/)
 
-</details>
+### ZEEB Arquitetura — MarTech, conversion tracking and Google Ads
 
-## Skills
+Implemented integrations on an existing landing page built with Lovable: GTM, GA4, Search Console and Google Ads. Set up tags, triggers and scroll, time-on-page and WhatsApp-click events to track the journey to contact. Planned and managed the Search campaign; the client started receiving leads in the first week.
 
-**Development:** PHP · JavaScript · HTML5 · CSS3 · WordPress · Drupal 7–10 · Elementor · ACF · Bootstrap · Twig · REST APIs · MySQL · PostgreSQL · Git · Linux · Composer · Drush
+`Lovable` · `Google Tag Manager` · `GA4` · `Google Ads` · `Search Console`
 
-**SEO and marketing:** Technical/on-page SEO · keyword research · Search Console · GA4 · Google Tag Manager · Google Ads · Google Business Profile · performance and analytics
+[View projects in portfolio](https://yoandryromay.com/projetos/)
 
-**Creative:** Photoshop · Adobe Illustrator · ChatGPT · Gemini · Copilot · AI tools and automation
+### NC Vinílicos — Landing page and lead generation
 
-## Education and languages
+Built a responsive landing page with WhatsApp integration and SEO, and managed Google Ads Search campaigns. Configured GA4/GTM events and conversions. The client reported new leads in the first week.
 
-**Computer Science Engineering** · UCI, Havana · **2010–2015**  
-**EF SET English Certificate** · **61/100** · [View certificate](https://www.efset.org/cert/1CibFk)
+`WordPress` · `Google Ads` · `GA4` · `GTM`
 
-**Languages, as listed in my résumé:** Spanish native (C2) · Portuguese intermediate (B1) · English intermediate (B1) · Russian beginner (A1).
+<a href="https://ncvinilicos.com.br/"><img src="https://raw.githubusercontent.com/YoaRomay/YoaRomay/main/assets/previews/nc-vinilicos.jpg" alt="Website screenshot — NC Vinílicos" width="500" /></a>
+
+[Visit website](https://ncvinilicos.com.br/)
+
+### Costão Matsuri 2027 — Promotional landing page and digital campaign
+
+Developed a promotional WordPress landing page for Nikko Turismo with a gallery, interest form and responsive content. Supported the digital campaign, including Google Ads, Meta Business Suite and performance monitoring.
+
+`WordPress` · `Elementor` · `Landing page` · `GA4`
+
+<a href="https://nikkoturismo.com.br/costao-matsuri/"><img src="https://raw.githubusercontent.com/YoaRomay/YoaRomay/main/assets/previews/costao-matsuri.jpg" alt="Website screenshot — Costão Matsuri 2027" width="500" /></a>
+
+[Visit website](https://nikkoturismo.com.br/costao-matsuri/)
+
+### Yoandry Romay — Professional portfolio
+
+Personal WordPress site with Elementor, ACF, dynamic content, filters and project organization, plus technical SEO and performance improvements.
+
+`WordPress` · `Elementor` · `ACF` · `AJAX` · `SEO`
+
+[Visit website](https://yoandryromay.com/)
+
+### PrimeKore — Personal brand website and digital presence
+
+Developed the WordPress website, visual identity, service pages, content and contact channels for my independent professional work.
+
+`WordPress` · `SEO` · `Web design` · `Performance`
+
+<a href="https://primekore.com.br/"><img src="https://raw.githubusercontent.com/YoaRomay/YoaRomay/main/assets/previews/primekore.jpg" alt="Website screenshot — PrimeKore" width="500" /></a>
+
+[Visit website](https://primekore.com.br/)
+
+## Professional experience
+
+- **Jan. 2024–present · Independent / PrimeKore, Brazil and Cuba** — Freelance Web Developer and Digital Marketing Analyst. Operating under the PrimeKore brand since 2026: websites and landing pages, WordPress customization, technical SEO, Google Ads, GA4/GTM and end-to-end project delivery.
+- **Sep.–Nov. 2026 · Nikko Turismo, São Paulo** — Digital Marketing Analyst | Web Development. WordPress, ACF, custom post types, AJAX filters, Costão Matsuri 2027 campaign, SEO, web performance and analytics.
+- **Jul. 2018–Feb. 2022 · XETID, Havana** — Web Development Specialist. Development, evolution and maintenance of Drupal institutional portals using PHP, Twig, JavaScript and Bootstrap, REST integrations, usability, accessibility and performance within multidisciplinary teams.
+- **Nov. 2017–Jul. 2018 · XETID, Havana** — Web Support and Development Specialist. Troubleshooting, Drupal portal maintenance and interface and feature improvements.
+
+## Institutional Drupal projects
+
+- **XETID institutional portal** — collaborative development and maintenance, responsive interfaces, content organization and performance improvements.
+- **MINCOM institutional portal** — development and evolution of Cuba’s Ministry of Communications website; participated in its software quality audit and certification process in 2019 with the National Software Quality Center.
+- **MINCOM Online Procedures System** — maintenance and improvement of features, navigation and usability for a digital services platform.
+- **ACRC institutional portal** — contributed to Drupal development and maintenance, front-end adjustments, responsive design and content organization.
 
 ## Other projects
 
-**Contextual Media SEO** — independent WordPress plugin for reviewing image metadata and contextual use, with a Portuguese, English and Spanish interface.
+- **Contextual Media SEO** — independent WordPress plugin for reviewing image metadata and contextual use, with a Portuguese, English and Spanish interface.
+- **[El Narrador del Velo](https://www.tiktok.com/@elnarradordelvelo)** — independent Spanish-language audiovisual content and storytelling project. Editorial planning, scripts, generative AI-assisted production, editing and performance tracking.
 
-[El Narrador del Velo](https://www.tiktok.com/@elnarradordelvelo) — independent content and storytelling project.
+## Education and languages
 
-<p align="center"><a href="https://github.com/YoaRomay/YoaRomay/blob/main/README.md">PT</a> · <a href="https://github.com/YoaRomay/YoaRomay/blob/main/README.en.md"><strong>EN</strong></a> · <a href="https://github.com/YoaRomay/YoaRomay/blob/main/README.es.md">ES</a></p>
+**Computer Science Engineering · Universidad de las Ciencias Informáticas (UCI), Havana · 2010–2015.**
+
+Native Spanish · Advanced Portuguese · Intermediate English (strong reading comprehension).
+
+EF SET English Certificate — 61/100 (2022, historical assessment; not necessarily my current proficiency). [View certificate](https://www.efset.org/cert/1CibFk).
+
+<p align="center"><a href="https://yoandryromay.com/">Portfolio</a> · <a href="https://www.linkedin.com/in/yoandry-romay/">LinkedIn</a> · <a href="https://profiles.wordpress.org/yoaromay/">WordPress.org</a> · <a href="mailto:yoandry.romay@gmail.com">Email</a></p>
